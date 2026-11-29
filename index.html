@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>להעיר את האישה הפראית</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700&family=Heebo:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: warm, intimate, unhurried — a women's retreat in the Galilee
+   IDEA: a handmade retreat invitation — torn-paper photos on cream and sand
+   PICTURE: the dancing-woman flyer as the opening screen
+   COLOUR and TYPE: cream + sand bands, earth brown text, terracotta accent; Heebo
+   LAYOUT: one centred column, alternating bands, sticky WhatsApp + form bar */
+:root{color-scheme:light;--cream:#FEFAEF;--sand:#F2ECE6;--sand2:#EEE7DB;--brown:#8A5A3C;--ink:#3E3532;--terra:#B97A52;--wa:#25D366}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--brown);font:400 18px/1.75 Heebo,Arial,sans-serif;overflow-x:clip;padding-bottom:84px}
+img{display:block;max-width:100%}
+.band{padding:clamp(40px,6vw,80px) max(6vw,20px)}
+.wrap{max-width:680px;margin:0 auto;text-align:center}
+.cream{background:var(--cream)}.sand{background:var(--sand)}
+h2{font-family:"Frank Ruhl Libre",serif;font-weight:500;color:var(--ink);font-size:clamp(30px,6.4vw,42px);line-height:1.15;margin:0 0 28px;text-wrap:balance}
+p{margin:0 0 22px;text-wrap:pretty}
+.lead{font-weight:600;font-size:clamp(21px,4.6vw,27px);line-height:1.45;color:var(--brown)}
+.torn{clip-path:polygon(0 3%,6% 1%,11% 4%,17% 0,24% 3%,31% 1%,38% 4%,45% 0,52% 3%,60% 1%,67% 4%,74% 0,81% 3%,88% 1%,94% 4%,100% 2%,99% 30%,100% 60%,99% 97%,93% 99%,86% 96%,79% 100%,72% 97%,64% 100%,57% 96%,50% 99%,43% 96%,35% 100%,28% 97%,20% 100%,13% 96%,6% 99%,0 97%,1% 65%,0 35%)}
+.ph{margin:10px auto 34px;border-radius:2px}
+.hero{background:#f3e6d6}
+.hero-women img{width:100%;height:clamp(190px,30vw,420px);object-fit:cover;object-position:50% 40%}
+.hero-txt{text-align:center;padding:clamp(36px,6vw,64px) 24px clamp(40px,6vw,64px);display:flex;flex-direction:column;align-items:center}
+.hero h1{margin:0}
+.hero h1 img{width:min(74vw,400px)}
+.hero-sub{margin:14px 0 0;font:500 clamp(30px,7vw,46px)/1.1 "Frank Ruhl Libre",serif;color:#4a2c1d}
+.orn{display:flex;align-items:center;gap:10px;margin:16px 0 12px}
+.orn span{width:44px;height:1px;background:#b97a52}
+.orn i{width:6px;height:6px;border-radius:50%;background:#b97a52}
+.hero-date{margin:0;font:300 clamp(19px,4.2vw,24px)/1.3 Heebo,sans-serif;letter-spacing:.2em;color:#4a2c1d}
+.hero-place{margin:6px 0 0;font:400 15px/1.4 Heebo,sans-serif;color:#7a5a46;letter-spacing:.03em}
+.hero-btn{margin-top:24px;padding-inline:40px;box-shadow:0 6px 18px rgba(138,90,60,.25)}
+.hero-dancer{position:relative;height:clamp(420px,70vw,620px);overflow:hidden;display:grid;place-items:end center}
+.hero-dancer img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.hero-dancer::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#f3e6d6 0%,rgba(243,230,214,0) 22%,rgba(243,230,214,0) 55%,rgba(243,230,214,.85) 100%);z-index:1}
+.hero-dancer p{position:relative;z-index:2;margin:0 0 clamp(30px,5vw,52px);padding:0 24px;text-align:center;font:500 clamp(21px,4.6vw,28px)/1.5 "Frank Ruhl Libre",serif;color:#4a2c1d;text-shadow:0 0 16px rgba(243,230,214,.95)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:26px 0 6px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:12px 26px;border-radius:999px;font:600 18px Heebo,sans-serif;text-decoration:none;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.b-form{background:var(--terra);color:#fff}
+.b-wa{background:var(--wa);color:#fff}
+.b-line{border:2px solid var(--terra);color:var(--terra);background:transparent}
+.date{font-size:20px;font-weight:600;color:var(--ink);margin-top:18px}
+.overlay{position:relative;overflow:hidden}
+.overlay img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55}
+.overlay .wrap{position:relative;color:#2f2724}
+.dance{padding-block:clamp(70px,12vw,120px)}.dance img{opacity:1;object-position:50% 30%}.dance::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(254,250,239,.35),rgba(254,250,239,.12) 50%,rgba(254,250,239,.4));z-index:0}.dance .wrap{z-index:1}.dance .lead{color:#4a2c1d;text-shadow:0 0 14px rgba(254,250,239,1),0 0 4px rgba(254,250,239,.9)}
+.hearts{letter-spacing:14px;color:var(--terra);font-size:26px}
+.list{list-style:none;padding:0;margin:10px 0 26px;text-align:right}
+.list li{position:relative;padding:14px 30px 14px 0;border-bottom:1px solid #e2d6c8}
+.list li::before{content:"";position:absolute;right:6px;top:27px;width:9px;height:9px;border-radius:50%;background:var(--terra)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.pair img{width:100%;aspect-ratio:6/7;object-fit:cover}
+.pair img:last-child{margin-top:60px}
+.ph.wide{margin-top:26px;aspect-ratio:16/8;object-fit:cover;width:100%}
+.vid{display:block;width:min(100%,380px);aspect-ratio:9/16;margin:24px auto 8px;border-radius:14px;background:#d9cfc4;box-shadow:0 6px 24px rgba(62,53,50,.18);object-fit:cover}
+.place{margin-top:26px}.place img{aspect-ratio:3/4}.place img:last-child{margin-top:0}
+.who{margin-bottom:44px}
+.who img{width:min(100%,420px);aspect-ratio:5/4;object-fit:cover;margin:0 auto 14px;clip-path:ellipse(48% 48% at 50% 50%)}
+.who h3{font-family:"Frank Ruhl Libre",serif;font-size:26px;font-weight:500;color:var(--ink);margin:0 0 12px}
+.who p{color:#5b4c44}
+.box{background:var(--sand2);padding:22px 20px;margin:0 0 16px;border-radius:4px}
+.price{font-size:20px;color:var(--ink)}
+.price b{font-size:30px;font-weight:800;display:block;color:var(--brown)}
+.price.small b{font-size:24px}
+.note{font-size:16px;color:#6e5d52}
+details{background:var(--sand2);margin:0 0 14px;border-radius:4px;text-align:right}
+summary{cursor:pointer;list-style:none;padding:18px 20px 18px 48px;font-weight:800;font-size:19px;color:var(--ink);position:relative;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;left:20px;top:12px;font-size:28px;font-weight:300;color:var(--terra)}
+details[open] summary::after{content:"–"}
+details p{padding:0 20px 18px;margin:0;color:#4e423c}
+.quote{position:relative;margin:0 0 22px;padding:44px 26px 14px;background:var(--cream);border-radius:6px;text-align:right;box-shadow:0 2px 14px rgba(138,90,60,.08)}
+.quote::before{content:"”";position:absolute;top:-6px;right:20px;font:800 84px/1 Georgia,serif;color:var(--terra);opacity:.55}
+.quote p{font-size:17px;line-height:1.8;color:#4e423c;margin:0 0 14px}
+.phones{font-size:20px;color:var(--ink);line-height:2.2}
+.phones a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--terra)}
+.foot{background:var(--ink);color:#e9dfd5;text-align:center;padding:26px 20px;font-size:15px}
+.foot a{color:#f3c9a8}
+.bar{position:fixed;inset-inline:0;bottom:0;z-index:5;display:flex;gap:10px;padding:12px max(4vw,12px) calc(12px + env(safe-area-inset-bottom));background:rgba(254,250,239,.96);box-shadow:0 -4px 18px rgba(62,53,50,.12)}
+.bar .btn{flex:1;min-height:48px;padding:10px 12px;font-size:17px}
+svg.wa{width:22px;height:22px;fill:currentColor;flex:none}
+@media(max-width:560px){body{font-size:17px}.pair{gap:10px}.pair img:last-child{margin-top:36px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-women"><img src="img/circle-wide.jpg" alt="נשים עומדות מחובקות עם ידיים מורמות, מגבן, מול נוף ירוק"></div>
+  <div class="hero-txt">
+    <h1><img src="img/title.png" alt="להעיר את האשה הפראית"></h1>
+    <p class="hero-sub">ריטריט נשים</p>
+    <div class="orn" aria-hidden="true"><span></span><i></i><span></span></div>
+    <p class="hero-date" dir="ltr">13–15.5.27</p>
+    <p class="hero-place">חוות אוהל יעל · יודפת, הגליל</p>
+    <a class="btn b-form hero-btn" href="https://docs.google.com/forms/d/1kPCGH-JaP2lZVmZKqdhXRy7ZTG_HmKXW25g8BIwKcao/viewform">להרשמה</a>
+  </div>
+  <div class="hero-dancer">
+    <img src="img/dance-wide.jpg" alt="">
+    <p>להכיר את עצמך מחדש<br>ולהתאהב בגוף שלך<br>כמקור של חופש, שמחה ועונג</p>
+  </div>
+</header>
+
+<section class="band cream">
+  <div class="wrap">
+    <p class="lead">אנחנו מזמינות אותך לחזור הביתה אלייך, למסע אל הגוף, למפגש עם העונג. לאפשר מרחב של שלווה ורוגע לנפש ולנשמה, בריטריט שמשלב ידע, תנועה ותרגולים מעולם הטנטרה, בחווה מפנקת בגליל, בחברת נשים בדיוק כמוך.</p>
+    <p class="date">13–15 במאי · חוות אוהל יעל, יודפת</p>
+    <div class="cta">
+      <a class="btn b-form" href="https://docs.google.com/forms/d/1kPCGH-JaP2lZVmZKqdhXRy7ZTG_HmKXW25g8BIwKcao/viewform">להרשמה</a>
+      <a class="btn b-line" href="#price">למחירים</a>
+    </div>
+  </div>
+</section>
+
+<section class="band sand">
+  <div class="wrap">
+    <p>גדלנו בעולם שמבקש מאיתנו לצמצם ולהסתיר את עצמנו – "להנמיך את הווליום", לבטא פחות את הרגשות שלנו ולהיות "ילדה טובה".</p>
+    <p>מגיל צעיר קיבלנו מסרים לא פשוטים על הגוף שלנו – שיש בו חלקים שצריך להסתיר ושעלינו להתבייש בו. לאורך שנות ההתבגרות שלנו למדנו שיש בו, בגוף שלנו, חלקים "לא יפים" ושצריך להתאמץ לשנות אותם.</p>
+    <p>למרות שהחברה המערבית נתפסת כחברה פתוחה וליברלית, יש טאבו גלוי וסמוי בכל מה שנוגע למיניות ולביטוי מיני. הטאבו הזה כולל גם את השדה של חיבור וחופש אל הגוף שלנו וגם את היכולת שלנו ליצור אינטימיות עם עצמנו ועם אחרים.</p>
+    <p>כל המסרים שצברנו מילדות נטמעו בגוף שלנו ומהווים חסמים לתנועת אנרגיית החיים שרוצה לנוע בגופנו.</p>
+    <p>בשנים האחרונות מצטבר, גם בעולם המדעי, ידע רב לגבי היותו של הגוף שער משמעותי לריפוי, ליצירת רווחה רגשית ולשחרור אמונות ותפיסות שמגבילות אותנו.</p>
+    <p class="lead">אנחנו מזמינות אותך להכיר מחדש ולהתאהב בגוף שלך כמקור של חופש, שמחה והרבה עונג.</p>
+    <img class="ph torn" src="img/yoga.jpg" alt="אישה עם ידיים פרושות מול הרי הגליל">
+  </div>
+</section>
+
+<section class="band overlay">
+  <img src="img/lying.jpg" alt="">
+  <div class="wrap">
+    <p class="lead">במסע האישי שלנו גילינו, כל אחת בדרכה, שהגוף שלנו הוא נתיב לאהבה ולביטוי עצמי בעולם, ושאפשר דרכו לבטא את העוצמה והיופי ששוכנים בתוך כל אחת מאיתנו. זאת הזדמנות ללמוד מחדש את השפה הנשכחת של הגוף, כי קיים ידע וחוכמה אינסופית בגוף שלך, והגיע הזמן שתהיה לך גישה לידע הזה!</p>
+    <div class="hearts">♥♥♥</div>
+  </div>
+</section>
+
+<section class="band overlay dance">
+  <img src="img/dancer.jpg" alt="">
+  <div class="wrap">
+    <p class="lead">זה הולך להיות מסע מהנה במיוחד, בו נלמד מחדש את ההקשבה לגוף. נלמד לשמוע את השפה הסומטית, כי הגוף מדבר אלינו כל הזמן, בעדינות וברכות. דרך ההקשבה, ההסכמה להיות עם מה שעולה, תנועה מודעת, תרגולים מעולם הטנטרה והמיניות המודעת, נוכל להיזכר איך להתחבר מחדש אל העונג שנמצא שם ומחכה לך שתסכימי לגלות אותו.</p>
+    <p class="lead">אחרי שנים במסע הזה אל הגוף ואל העצמי האותנטי, אנחנו מזמינות אותך להצטרף אלינו לחוויה מיוחדת שעשויה להיות משנת חיים, של חיבור אלייך.</p>
+  </div>
+</section>
+
+<section class="band cream" style="padding-bottom:10px">
+  <div class="wrap"><img class="ph torn" src="img/altar.jpg" alt="מזבח נרות, נוצות ופרח אדום"></div>
+</section>
+
+<section class="band sand">
+  <div class="wrap">
+    <h2>מה הולך להיות?</h2>
+    <p>בכל יום, בצורה מובנית והדרגתית, נחווה ונתרגל כלים שונים מעולם הטנטרה לחיבור פנימי עמוק והיכרות עם השפה של הגוף שלנו.</p>
+    <ul class="list">
+      <li>נלמד לזהות ונעבוד עם המקומות בהם אנחנו פועלות מתוך ריצוי או דפוסים של התנגדות</li>
+      <li>נלמד להעלות את אנרגיית החיים שלנו כדי לחוות חיות, חיוניות ושמחה ביומיום שלנו</li>
+      <li>נעבור תהליכים של חיבור לנשיות ולמיניות הנקבית</li>
+      <li>נחווה תרגולים, טקסים ומדיטציות מעולם הטנטרה לחיבור אל העונג והגוף</li>
+      <li>נזהה מה חוסם אותנו מלחוות עונג ואיך למוסס את החסמים האלה</li>
+      <li>נכיר את המבנה והתפקוד של האנטומיה של איברי המין – דברים שלא ידעת שאת לא יודעת</li>
+      <li>נפתח דלתות חדשות אל חוויות חדשות של אהבה, שמחה ועונג</li>
+      <li>נתפנק באחוזה היפהפייה, מהנוף שסביבנו וממתקני המקום</li>
+    </ul>
+    <p>חלק מהלמידה תהיה תיאורטית, אבל ברובה היא תהיה חווייתית-סומטית (דרך הגוף).</p>
+    <div class="pair">
+      <img class="torn" src="img/green.jpg" alt="משתתפת בתרגול תנועה, עיניים עצומות">
+      <img class="torn" src="img/black.jpg" alt="משתתפת בהקשבה לגוף, ידיים על הלב והבטן">
+    </div>
+    <img class="ph torn wide" src="img/clay.jpg" alt="נשים יושבות על מזרנים בחוץ ועובדות עם חימר">
+  </div>
+</section>
+
+<section class="band cream">
+  <div class="wrap">
+    <h2>מי אנחנו?</h2>
+    <img class="ph torn" src="img/duo.jpg" alt="אפרת וגילי בחדר הסדנאות, מול מגש נרות">
+    <div class="who">
+      <img src="img/efrat.jpg" alt="אפרת ארגמן">
+      <h3>אפרת ארגמן</h3>
+      <p>תלמידה נצחית ובלתי מתפשרת של החיים. מאפשרת ביודנסה כבר 17 שנים, בוגרת לימודי שאמאניזם, הנחיית מעגלי נשים, טנטרה תרפיה ב"מארג" ותואר ראשון במדעי ההתנהגות. מנחה סדנאות וריטריטים בארץ ובחו"ל. אבל לפני כל אלה, אני לומדת כל חיי את עצמי ואנשים אחרים, ומרגישה שהשליחות שלי היא להביא לעולם ולעצמי שמחה, אהבה וריפוי דרך תרגול אהבה באמצעות הגוף והתודעה.</p>
+    </div>
+    <div class="who">
+      <img src="img/gili-site.jpg" alt="גילי אור ברקן" style="object-position:50% 28%">
+      <h3>גילי אור ברקן</h3>
+      <p>מנחה לטנטרה תרפיה ומיניות מודעת. בוגרת תוכנית ההכשרה של "מארג" ומלווה את קורס ההכשרה הנוכחי. מלווה תהליכי עומק לריפוי ואהבה עבור זוגות ויחידים. עובדת עם כלים נוספים: תרפיה בנשימה, קונסטלציה משפחתית, סאונד הילינג ופוקוסינג.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band sand">
+  <div class="wrap">
+    <h2>על המקום בו נתארח</h2>
+    <img class="ph torn" src="img/hands.jpg" alt="ידיים שלובות מול נוף הרים בגליל">
+    <p>הריטריט יתקיים באוהל יעל, חווה אקולוגית בהר ביודפת, שנמצאת בשמורת טבע מקסימה בלב הטבע הפראי.</p>
+    <p>במקום חדר סדנאות עם קמין, מזרנים וכריות.</p>
+    <p><strong>הלינה באוהלים.</strong> מי שתרצה, תוכל לישון באחד המרחבים על מזרן. יש גם חדר זוגי, בתוספת תשלום של 400 ₪ לאדם.</p>
+    <p>במתחם החווה מתקנים מפנקים שישמשו אותנו במהלך סוף השבוע: האט טאב מפנק תחת כיפת השמיים, בריכה אקולוגית וסאונה פינית.</p>
+    <p>האזור היפהפה מציע מסלולי הליכה ופינות קסם ממש מעבר לשער שבמתחם.</p>
+    <video class="vid" src="img/place.mp4" poster="img/place-poster.jpg" controls playsinline preload="metadata"></video>
+    <div class="pair place"><img class="torn" src="img/studio.jpg" alt="חדר הסדנאות בחווה: עץ, שטיחים, כריות וקמין"><img class="torn" src="img/hottub.jpg" alt="האט טאב מעץ בין העצים והסלעים"></div>
+  </div>
+</section>
+
+<section class="band cream">
+  <div class="wrap">
+    <h2>ארוחות</h2>
+    <p>כדי לאפשר מחיר נגיש, וגם כי אנחנו יודעות שהארוחות הכי טעימות הן הארוחות שאנחנו מכינות, כל אחת תביא מאכלים מבושלים או מצרכים להכנת אוכל, וביחד ניצור ארוחות עשירות, טעימות ומזינות.</p>
+  </div>
+</section>
+
+<section class="band sand" id="words">
+  <div class="wrap">
+    <h2>כמה מילים מנשים שעברו איתנו את החוויה הזו</h2>
+    <img class="ph torn" src="img/circle.jpg" alt="נשים מחובקות זו בזו בבריכה, מגבן">
+    <figure class="quote"><p>בהודיה רכה ומתעגלת לאפרת וגילי, על הובלה נשית, זורמת, רכה ועוצמתית, בסדנה להעיר את האישה הפראית. בידיים בטוחות ובלב פתוח, יצרתן מרחב שאפשר לחכמה הנשית להתגלות בעדינות, ולכל אחת מאיתנו להתרכך אל עצמה.</p><p>זכיתי להעמיק בידע על נשיות, עונג, בושה ופחד, ובעיקר להקשיב למה שהלב והגוף כבר ידעו מזמן.</p><p>לאורך הסדנה השלתי מעליי מטענים שכבר אינם משרתים אותי, ופגשתי עוד רכות, עוד התעגלות, עוד עוצמה שקטה שאפשרה לי פשוט להיות.</p></figure>
+    <figure class="quote"><p>רוצה להודות על ימים נפלאים של חיבור למהות, לאני הפנימי שלי. ימים של שחרור עצב וכאב עמוק של פרידה מאחי היקר.</p><p>הרגשתי הרבה תמיכה ושייכות מגילי ואפרת, המנחות הנפלאות, ומהקבוצה, שהיה לי חיבור מיידי לכל אחת מהן. המנחות הובילו אותנו ברגישות ובסבלנות לקבל את עצמנו ללא בושה, אשמה ופחד, להיות מי שאנחנו בגאווה גדולה.</p><p>לאט לאט נפתחתי ויכולתי להשתחרר מרגשות עמוקים שהדחקתי. ממצב זה יכולתי להתמסר לנשיות שלי, לעונג, בשמחה, בהומור ובהרגשת חופש עילאית. מרגישה היום, אחרי הריטריט, שירד ממני עול כבד, והתחברתי לקלות לחיים. תודה על הזדמנות מדהימה שאפשרתן לי.</p></figure>
+    <figure class="quote"><p>זכיתי להצטרף לריטריט האישה הפראית של אפרת וגילי. חוויתי מסע שבו המנחות לקחו אותנו יד ביד לצלילה לעולם המיניות והנשיות.</p><p>אפשרתי לעצמי להתפרק ולהשתחרר כמו שמזמן לא הרשיתי לעצמי, והבנתי שהשחרור כל כך משמעותי כדי לחוות עונג. המנחות כל כך מקצועיות, עם ידע, והרגשתי שאני יכולה לסמוך עליהן.</p><p>היה מרתק, מצחיק, מרגש. המרחב היה קסום ומאפשר, והנשים שהגיעו היו כמו רחם, ואפשרו לי להיות מי שאני, בלי מסכות. ממליצה לכל אישה.</p></figure>
+    <figure class="quote"><p>חוויה עוצמתית, ואני עוד מעבדת, מעכלת וממשיכה להתחבר, גם כשהשגרה מתחילה להכתיב את רשמיה.</p><p>ההנחיה הייתה הדרגתית ומדויקת, קלילה, מאפשרת ורגישה. היה לנו מרתק יחד, הבננות. התחברנו מאוד מהר, והיה מרגש לעבור יחד תהליכים מרתקים ומעמיקים, עדינים ומעצימים, לחשוף, להיפתח, לשחרר, להגביר עוד את האהבה. תודה על הזכות ועל העונג 💗</p></figure>
+  </div>
+</section>
+
+<section class="band cream" id="price">
+  <div class="wrap">
+    <h2>אז במה העונג הזה עולה?</h2>
+    <div class="box price">מחיר מוזל לנרשמות עד 26.3<b>1,800 ₪</b></div>
+    <div class="box price">מחיר מלא (במידה ויישאר מקום)<b>2,100 ₪</b></div>
+    <div class="box price small">חדר זוגי במקום לינה באוהל<b>+400 ₪ לאדם</b></div>
+    <div class="cta"><a class="btn b-form" href="https://docs.google.com/forms/d/1kPCGH-JaP2lZVmZKqdhXRy7ZTG_HmKXW25g8BIwKcao/viewform">לטופס ההרשמה</a></div>
+  </div>
+</section>
+
+<section class="band sand">
+  <div class="wrap">
+    <h2>שאלות ותשובות</h2>
+    <details><summary>מה זה טנטרה?</summary><p>טנטרה היא דרך חיים רוחנית שהמהות שלה מדברת על היכולת להיות בהתמסרות לחיים ובאהבה לעצמנו, על כל חלקינו. הטנטרה רואה באנרגיה המינית שלנו מקור לריפוי, ואנרגיה שניתן להתמיר לאנרגיית חיים התורמת לנו בכל תחומי החיים. בתרגולים הטנטריים אנחנו עובדות על פתיחת הלב, חיבור לגוף, עבודה עם רגשות, שחרור דפוסים של בושה ואשמה, ויכולת להתחבר לעונג.</p></details>
+    <details><summary>אני קצת ביישנית. זה מתאים לי?</summary><p>התרגול מתאים לנשים שאלו צעדיהן הראשונים בעולם הטנטרה. הוא נעשה באופן הדרגתי, ואנחנו נכנסות לעומק רק אחרי שכל הקבוצה מרגישה ביטחון. בנוסף, לא יהיה תרגול חובה. אם משהו מרגיש לך לא מדויק, נשמח לעזור לדייק אותו עבורך, או שכמובן תוכלי גם לא לעשות.</p></details>
+    <details><summary>האם יהיה עירום במרחב?</summary><p>יכול להיות שיהיה עירום. עירום הוא דרך לאפשר לנו לחוות עוד חופש עם הגוף. אך בשום אופן לא תהיה חובה או עידוד להוריד בגדים. יהיו מקומות שבהם זה יתאפשר בחלק מהסדנה, כך שיכול להיות שתראי סביבך נשים עירומות.</p></details>
+    <details><summary>האם יש צורך בניסיון קודם בעולם הטנטרה?</summary><p>לא. המרחב מתאים מאוד לנשים שאלו צעדיהן הראשונים, וגם לנשים מנוסות בעולם הטנטרה, כיוון שככל שנכיר ונתרגל את ההקשבה לגוף ואת התרגולים של הנעת אנרגיה בגוף, כך נוכל לחוות יותר ולהתענג יותר.</p></details>
+    <details><summary>האם תהיה עבודה אינטימית בזוגות? מגע קרוב?</summary><p>תהיה הזמנה לעבודה בזוגות. יכול להיות שתהיה גם עבודה אינטימית. בכל מקרה, לכל אחת מהמשתתפות תהיה בחירה, בכל רגע ובכל שלב, אם היא רוצה לעבוד בזוג או לבד. אחד הדברים החשובים לנו הוא הקשבה לגוף ולמה שנכון לך בכל רגע.</p></details>
+    <details><summary>איפה ישנים?</summary><p>הלינה באוהלים. מי שתרצה, תוכל לישון באחד המרחבים על מזרן. יש גם חדר זוגי, בתוספת תשלום של 400 ₪ לאדם.</p></details>
+  </div>
+</section>
+
+<section class="band cream">
+  <div class="wrap">
+    <h2>דברו איתנו</h2>
+    <p>לחצו על הכפתור להודעת ווטסאפ או התקשרו:</p>
+    <div class="cta">
+      <a class="btn b-wa" href="https://wa.me/972544799145?text=%D7%94%D7%99%D7%99%20%D7%92%D7%99%D7%9C%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%A8%D7%99%D7%98%D7%A8%D7%99%D7%98%20%D7%94%D7%90%D7%99%D7%A9%D7%94%20%D7%94%D7%A4%D7%A8%D7%90%D7%99%D7%AA"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>ווטסאפ לגילי</a>
+      <a class="btn b-wa" href="https://wa.me/972543088803?text=%D7%94%D7%99%D7%99%20%D7%90%D7%A4%D7%A8%D7%AA%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%A8%D7%99%D7%98%D7%A8%D7%99%D7%98%20%D7%94%D7%90%D7%99%D7%A9%D7%94%20%D7%94%D7%A4%D7%A8%D7%90%D7%99%D7%AA"><svg class="wa" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>ווטסאפ לאפרת</a>
+    </div>
+    <div class="phones">
+      גילי · <a href="tel:0544799145" dir="ltr">054-4799145</a><br>
+      אפרת · <a href="tel:0543088803" dir="ltr">054-3088803</a>
+    </div>
+    <div class="cta"><a class="btn b-form" href="https://docs.google.com/forms/d/1kPCGH-JaP2lZVmZKqdhXRy7ZTG_HmKXW25g8BIwKcao/viewform">לטופס ההרשמה</a></div>
+    <p class="note" style="margin-top:22px">מצפות לך באהבה 💗 אפרת וגילי</p>
+  </div>
+</section>
+
+<footer class="foot">לסדנאות ואירועים נוספים של גילי: <a href="https://gili-site-vercel.vercel.app/">לאתר הבית ←</a></footer>
+
+<nav class="bar" aria-label="הרשמה ויצירת קשר">
+  <a class="btn b-form" href="https://docs.google.com/forms/d/1kPCGH-JaP2lZVmZKqdhXRy7ZTG_HmKXW25g8BIwKcao/viewform">להרשמה</a>
+  <a class="btn b-wa" href="https://wa.me/972544799145?text=%D7%94%D7%99%D7%99%20%D7%92%D7%99%D7%9C%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A4%D7%A8%D7%98%D7%99%D7%9D%20%D7%A2%D7%9C%20%D7%A8%D7%99%D7%98%D7%A8%D7%99%D7%98%20%D7%94%D7%90%D7%99%D7%A9%D7%94%20%D7%94%D7%A4%D7%A8%D7%90%D7%99%D7%AA">ווטסאפ</a>
+</nav>
+
+</body>
+</html>
