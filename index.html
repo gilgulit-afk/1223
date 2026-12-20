@@ -89,6 +89,19 @@ details p{padding:0 20px 18px;margin:0;color:#4e423c}
 .bar .btn{flex:1;min-height:48px;padding:10px 12px;font-size:17px}
 svg.wa{width:22px;height:22px;fill:currentColor;flex:none}
 @media(max-width:560px){body{font-size:17px}.pair{gap:10px}.pair img:last-child{margin-top:36px}}
+@media(min-width:900px){
+.hero-women img{height:auto;max-height:min(40vh,380px);aspect-ratio:1557/380;object-position:50% 35%}
+.hero-txt{padding:clamp(28px,4vh,44px) 24px clamp(32px,5vh,52px)}
+.hero h1 img{width:min(28vw,330px)}
+.hero-sub{margin-top:10px;font-size:40px}
+.hero-btn{margin-top:20px}
+.hero-dancer{height:auto;display:flex;flex-direction:column;align-items:center;padding:0 24px 56px}
+.hero-dancer::before{display:none}
+.hero-dancer img{position:relative;inset:auto;width:auto;height:min(68vh,560px);aspect-ratio:485/768;object-fit:cover;-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 60%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 60%,transparent 100%)}
+.hero-dancer p{margin:-40px 0 0;font-size:26px}
+.bar{inset-inline:auto;left:24px;bottom:24px;padding:10px;gap:8px;border-radius:999px;box-shadow:0 8px 28px rgba(62,53,50,.18)}
+.bar .btn{flex:none;min-height:44px;padding:10px 26px;font-size:16px}
+}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
 </style>
 </head>
